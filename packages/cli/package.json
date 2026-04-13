@@ -1,0 +1,19 @@
+{
+  "name": "@cascade/cli",
+  "version": "0.1.0",
+  "description": "Cascade CLI — init, resolve, emit, validate",
+  "type": "module",
+  "bin": {
+    "cascade": "./dist/index.js"
+  },
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@cascade/core": "workspace:*",
+    "@cascade/adapters": "workspace:*"
+  },
+  "license": "MIT"
+}

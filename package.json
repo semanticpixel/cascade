@@ -1,0 +1,17 @@
+{
+  "name": "cascade",
+  "private": true,
+  "description": "The React for AI-native software engineering. Declarative context cascade, composable specs, and continuous verification for AI agents.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "packageManager": "pnpm@10.28.2",
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "tsup": "^8.5.1",
+    "turbo": "^2.9.6",
+    "typescript": "^6.0.2",
+    "vitest": "^4.1.4"
+  }
+}
